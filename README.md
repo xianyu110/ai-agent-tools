@@ -207,6 +207,7 @@ Welcome to AI Agent Tools! This is a curated collection of AI tools, utilities, 
 ### Image Generation
 
 * **[DALL·E 2](https://openai.com/dall-e-2)** - AI system that can create realistic images and art from a description in natural language
+* **[GPT Image 2](https://gptimage2.asia/)** - AI image generator and editor for marketing visuals, ecommerce images, social graphics, and brand assets
 * **[Midjourney](https://www.midjourney.com/)** - AI art generator that creates images from text prompts
 * **[Stable Diffusion](https://stability.ai/)** - Open-source image generation model
 * **[Adobe Firefly](https://www.adobe.com/products/firefly.html)** - Creative generative AI models
